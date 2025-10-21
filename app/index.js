@@ -5,8 +5,8 @@ import { SafeAreaView } from "react-native-safe-area-context";
 export default function Home() {
   return (
     <SafeAreaView style={estilos.container}>
-      <Text style={estilos.titulo}>App de Treinos</Text>
-      <Button title="Ir para Treinos" onPress={() => router.push("/treinos")} />
+      <Text style={estilos.titulo}>Meus Filmes</Text>
+      <Button title="Meus Filmes" onPress={() => router.push("/treinos")} />
     </SafeAreaView>
   );
 }
